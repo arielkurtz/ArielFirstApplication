@@ -29,6 +29,7 @@
 
     <!-- Israeli flag -->
     <ImageView
+        android:visibility="invisible"
         android:id="@+id/flagImage"
         android:layout_width="100dp"
         android:layout_height="85dp"
@@ -141,6 +142,7 @@
 
     <!-- Bottom button -->
     <Button
+        android:visibility="invisible"
         android:id="@+id/proudButton"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
@@ -154,5 +156,30 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintBottom_toBottomOf="parent" />
+
+
+    <Switch
+        android:id="@+id/swYuval"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="32dp"
+        android:text="Switch"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <SeekBar
+        android:id="@+id/seekBar"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:max="100"
+        android:progress="100"
+        app:layout_constraintTop_toBottomOf="@id/swYuval"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+
 
 </androidx.constraintlayout.widget.ConstraintLayout>
