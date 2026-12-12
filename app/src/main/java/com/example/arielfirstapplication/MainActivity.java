@@ -203,6 +203,8 @@ public class MainActivity extends AppCompatActivity {
             @Override
             public void onClick(View v) {
 
+
+
                 int newMin;
                 int newMax;
 
@@ -224,8 +226,13 @@ public class MainActivity extends AppCompatActivity {
                 min = newMin;
                 max = newMax;
 
-                // הגרלת מספר חדש
-                secretNumber = (int)(Math.random() * (max - min + 1L)) + min;
+// הגרלת מספר חדש
+                secretNumber = (int)(Math.random() * (max - min + 1)) + min;
+
+                Toast.makeText(MainActivity.this,
+                        "מינימום: " + min +
+                                " מקסימום: " + max,
+                        Toast.LENGTH_LONG).show();
 
                 // איפוס המשתנים
                 attempts = 0;
